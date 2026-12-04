@@ -1,0 +1,20 @@
+[project]
+name = "airlow"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Mohammad Zeeshan", email = "azeeshan20@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "apache-airflow>=3.4.0",
+    "apache-airflow-providers-standard>=1.22.0",
+]
+
+[project.scripts]
+airlow = "airlow:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
